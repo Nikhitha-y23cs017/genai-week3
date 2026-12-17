@@ -1,0 +1,5 @@
+# The baseline needs no packages (Python standard library only).
+# Optional:
+# sentence-transformers
+# openai
+# google-genai

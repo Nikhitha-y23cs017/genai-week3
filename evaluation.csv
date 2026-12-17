@@ -1,0 +1,12 @@
+test,expected,actual,status
+exact: Python Basics,W01,W01=0.671,PASS
+synonym: overcome stage fright,W03,no result,FAIL
+paraphrase: create a website,W02,no result,FAIL
+misspelling: pyhton programing,W01,no result,FAIL
+out-of-domain: chocolate cake recipe,no result,no result,PASS
+rare code: CS417,W07,W07=0.316,PASS
+relevant: SQL database queries,W04,W04=0.730,PASS
+relevant: job interview resume,W06,W06=0.801,PASS
+upsert W08,"W08 first, 8 records","W08=0.750, 8 records",PASS
+delete W08,"no result, 7 records","no result, 7 records",PASS
+zero vector (empty query),no result,no result,PASS
